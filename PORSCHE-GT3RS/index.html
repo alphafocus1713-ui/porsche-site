@@ -1,0 +1,1219 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#080808">
+
+  <title>911 GT3 RS — Engineered to Dominate</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap"
+    rel="stylesheet"
+  >
+
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<main>
+
+  <!-- =====================================
+       SECTION 1 — HERO
+  ====================================== -->
+
+  <section class="hero" id="exterior">
+
+    <div class="hero-stage">
+
+      <nav class="main-nav">
+
+        <a href="#exterior" class="nav-brand">
+          PORSCHE
+        </a>
+
+        <div class="nav-links">
+
+          <a href="#exterior-gallery">EXTERIOR</a>
+
+          <a href="#aerodynamics">AERODYNAMICS</a>
+
+          <a href="#unlock">EXPERIENCE</a>
+
+        </div>
+
+        <div class="nav-model">
+          911 GT3 RS
+        </div>
+
+      </nav>
+
+
+      <div class="car-container">
+
+        <canvas
+          id="carCanvas"
+          width="1280"
+          height="720"
+        ></canvas>
+
+      </div>
+
+
+      <div class="story-overlay">
+
+        <p class="story-kicker">
+          PORSCHE / MOTORSPORT
+        </p>
+
+        <h2
+          class="story-message"
+          id="storyMessage"
+          aria-live="polite"
+        >
+          BORN FOR THE UNFORGIVING
+        </h2>
+
+      </div>
+
+
+      <div class="hero-content">
+
+        <p class="eyebrow">
+          ENGINEERED TO DOMINATE
+        </p>
+
+        <h1>
+          911 GT3 RS
+        </h1>
+
+        <div class="scroll-indicator">
+
+          <span class="scroll-line"></span>
+
+          <span>SCROLL TO EXPLORE</span>
+
+        </div>
+
+      </div>
+
+
+      <div class="frame-counter" id="frameCounter">
+        001 / 233
+      </div>
+
+    </div>
+
+  </section>
+
+
+  <!-- =====================================
+       SECTION 2 — AERODYNAMICS
+  ====================================== -->
+
+  <section
+    class="aero-section"
+    id="aerodynamics"
+  >
+
+    <div class="aero-stage">
+
+
+      <!-- SCENE 1: INTRO -->
+
+      <div
+        class="aero-scene aero-intro active"
+        data-scene="0"
+      >
+
+        <div class="intro-content">
+
+          <p class="aero-kicker">
+            THE ENGINEERING BEHIND THE MACHINE
+          </p>
+
+          <h2>
+            EVERY LINE<br>
+            HAS A PURPOSE.
+          </h2>
+
+          <div class="intro-bottom">
+
+            <span>911 GT3 RS</span>
+
+            <span>01 — AERODYNAMICS</span>
+
+          </div>
+
+        </div>
+
+      </div>
+
+
+      <!-- SCENE 2: OPENING -->
+
+      <div
+        class="aero-scene"
+        data-scene="1"
+      >
+
+        <img
+          src="assets/exterior-details/opening.webp"
+          class="aero-image"
+          alt="Porsche 911 GT3 RS cinematic opening view"
+          loading="eager"
+        >
+
+        <div class="aero-image-shade"></div>
+
+        <div class="aero-copy">
+
+          <p class="aero-kicker">
+            01 / THE PHILOSOPHY
+          </p>
+
+          <h2>
+            THE ART OF<br>
+            AERODYNAMICS.
+          </h2>
+
+          <p class="aero-description">
+            Every surface of the GT3 RS serves a purpose.
+            Its bodywork is shaped by the pursuit of airflow,
+            stability and performance, transforming aerodynamic
+            engineering into an unmistakable visual identity.
+          </p>
+
+        </div>
+
+      </div>
+
+
+      <!-- SCENE 3: FRONT -->
+
+      <div
+        class="aero-scene"
+        data-scene="2"
+      >
+
+        <img
+          src="assets/exterior-details/front-aero.webp"
+          class="aero-image"
+          alt="Porsche 911 GT3 RS front aerodynamic details"
+          loading="eager"
+        >
+
+        <div class="aero-image-shade"></div>
+
+        <div class="aero-copy">
+
+          <p class="aero-kicker">
+            02 / FRONT ENGINEERING
+          </p>
+
+          <h2>
+            AIR IS<br>
+            A TOOL.
+          </h2>
+
+          <p class="aero-description">
+            The front splitter, air channels and carefully
+            sculpted vents guide airflow around the vehicle.
+            Every element contributes to aerodynamic efficiency
+            and helps maintain stability under demanding conditions.
+          </p>
+
+        </div>
+
+      </div>
+
+
+      <!-- SCENE 4: SIDE -->
+
+      <div
+        class="aero-scene"
+        data-scene="3"
+      >
+
+        <img
+          src="assets/exterior-details/side-profile.webp"
+          class="aero-image"
+          alt="Porsche 911 GT3 RS side profile"
+          loading="eager"
+        >
+
+        <div class="aero-image-shade"></div>
+
+        <div class="aero-copy">
+
+          <p class="aero-kicker">
+            03 / FORM AND FUNCTION
+          </p>
+
+          <h2>
+            SCULPTED BY<br>
+            PERFORMANCE.
+          </h2>
+
+          <p class="aero-description">
+            The distinctive bodywork, integrated air intakes
+            and sculpted wheel arches are more than visual
+            statements. Their geometry is designed around
+            managing airflow while preserving the car's
+            unmistakable silhouette.
+          </p>
+
+        </div>
+
+      </div>
+
+
+      <!-- SCENE 5: REAR -->
+
+      <div
+        class="aero-scene"
+        data-scene="4"
+      >
+
+        <img
+          src="assets/exterior-details/rear-aero.webp"
+          class="aero-image"
+          alt="Porsche 911 GT3 RS rear wing and diffuser"
+          loading="eager"
+        >
+
+        <div class="aero-image-shade"></div>
+
+        <div class="aero-copy">
+
+          <p class="aero-kicker">
+            04 / REAR AERODYNAMICS
+          </p>
+
+          <h2>
+            DOWNFORCE.<br>
+            REDEFINED.
+          </h2>
+
+          <p class="aero-description">
+            The prominent rear wing and diffuser work together
+            to generate aerodynamic downforce. Their design
+            reflects the GT3 RS philosophy: engineering that
+            turns aerodynamic forces into confidence and control.
+          </p>
+
+        </div>
+
+      </div>
+
+
+      <!-- AERODYNAMICS PROGRESS -->
+
+      <div class="aero-progress">
+
+        <span class="aero-progress-line">
+
+          <span id="aeroProgressFill"></span>
+
+        </span>
+
+        <span id="aeroSceneCounter">
+          01 / 05
+        </span>
+
+      </div>
+
+
+      <div class="aero-scroll-hint">
+        SCROLL TO DISCOVER
+      </div>
+
+    </div>
+
+  </section>
+
+
+  <!-- =====================================
+       SECTION 3 — EXTERIOR DETAILS
+  ====================================== -->
+
+  <section
+    class="exterior-section"
+    id="exterior-gallery"
+  >
+
+    <div class="exterior-stage">
+
+
+      <!-- IMAGE 1: HEADLIGHTS -->
+
+      <article
+        class="exterior-scene active"
+        data-exterior-scene="0"
+      >
+
+        <img
+          src="assets/exterior-details/headlights.webp"
+          class="exterior-image"
+          alt="Porsche 911 GT3 RS front LED headlights"
+          loading="eager"
+        >
+
+        <div class="exterior-image-shade"></div>
+
+        <div class="exterior-copy">
+
+          <p class="exterior-kicker">
+            01 / FRONT LIGHTING
+          </p>
+
+          <h2>
+            THE FIRST<br>
+            IMPRESSION.
+          </h2>
+
+          <p class="exterior-description">
+            Distinctive lighting meets purposeful design.
+            Every contour around the front end contributes
+            to the unmistakable character of the 911 GT3 RS.
+            Precision is visible even before the engine comes alive.
+          </p>
+
+        </div>
+
+        <span class="exterior-index">
+          01 — 05
+        </span>
+
+      </article>
+
+
+      <!-- IMAGE 2: FRONT HOOD -->
+
+      <article
+        class="exterior-scene"
+        data-exterior-scene="1"
+      >
+
+        <img
+          src="assets/exterior-details/front-hood.webp"
+          class="exterior-image"
+          alt="Porsche 911 GT3 RS front hood and air vents"
+          loading="eager"
+        >
+
+        <div class="exterior-image-shade"></div>
+
+        <div class="exterior-copy">
+
+          <p class="exterior-kicker">
+            02 / FRONT STRUCTURE
+          </p>
+
+          <h2>
+            FORM WITH<br>
+            A FUNCTION.
+          </h2>
+
+          <p class="exterior-description">
+            The sculpted bonnet and integrated air outlets
+            reflect a design philosophy where visual aggression
+            serves a technical purpose. Nothing is shaped
+            without a reason.
+          </p>
+
+        </div>
+
+        <span class="exterior-index">
+          02 — 05
+        </span>
+
+      </article>
+
+
+      <!-- IMAGE 3: WHEELS -->
+
+      <article
+        class="exterior-scene"
+        data-exterior-scene="2"
+      >
+
+        <img
+          src="assets/exterior-details/wheels.webp"
+          class="exterior-image"
+          alt="Porsche 911 GT3 RS lightweight performance wheel"
+          loading="eager"
+        >
+
+        <div class="exterior-image-shade"></div>
+
+        <div class="exterior-copy">
+
+          <p class="exterior-kicker">
+            03 / WHEEL ENGINEERING
+          </p>
+
+          <h2>
+            EVERY GRAM<br>
+            MATTERS.
+          </h2>
+
+          <p class="exterior-description">
+            Lightweight wheel construction and high-performance
+            braking hardware work together to deliver precise
+            control. Every component is part of a system
+            designed around performance.
+          </p>
+
+        </div>
+
+        <span class="exterior-index">
+          03 — 05
+        </span>
+
+      </article>
+
+
+      <!-- IMAGE 4: SIDE INTAKE -->
+
+      <article
+        class="exterior-scene"
+        data-exterior-scene="3"
+      >
+
+        <img
+          src="assets/exterior-details/side-intake.webp"
+          class="exterior-image"
+          alt="Porsche 911 GT3 RS side air intake and bodywork"
+          loading="eager"
+        >
+
+        <div class="exterior-image-shade"></div>
+
+        <div class="exterior-copy">
+
+          <p class="exterior-kicker">
+            04 / AIRFLOW DESIGN
+          </p>
+
+          <h2>
+            DESIGNED<br>
+            TO BREATHE.
+          </h2>
+
+          <p class="exterior-description">
+            Carefully shaped openings and sculpted surfaces
+            guide airflow around the body. The result is a
+            balance between cooling requirements, aerodynamic
+            performance and unmistakable design.
+          </p>
+
+        </div>
+
+        <span class="exterior-index">
+          04 — 05
+        </span>
+
+      </article>
+
+
+      <!-- IMAGE 5: REAR WING -->
+
+      <article
+        class="exterior-scene"
+        data-exterior-scene="4"
+      >
+
+        <img
+          src="assets/exterior-details/rear-wing.webp"
+          class="exterior-image"
+          alt="Porsche 911 GT3 RS rear wing and carbon fibre supports"
+          loading="eager"
+        >
+
+        <div class="exterior-image-shade"></div>
+
+        <div class="exterior-copy">
+
+          <p class="exterior-kicker">
+            05 / REAR AERODYNAMICS
+          </p>
+
+          <h2>
+            PURPOSE IN<br>
+            EVERY DETAIL.
+          </h2>
+
+          <p class="exterior-description">
+            The prominent rear wing is more than a visual
+            statement. It is a key component of the aerodynamic
+            package, engineered to generate downforce and
+            reinforce the car's track-focused character.
+          </p>
+
+        </div>
+
+        <span class="exterior-index">
+          05 — 05
+        </span>
+
+      </article>
+
+
+      <!-- EXTERIOR PROGRESS -->
+
+      <div class="exterior-progress">
+
+        <span class="exterior-progress-track">
+
+          <span id="exteriorProgressFill"></span>
+
+        </span>
+
+        <span id="exteriorSceneCounter">
+          01 / 05
+        </span>
+
+      </div>
+
+
+      <div class="exterior-scroll-hint">
+        CONTINUE EXPLORING
+      </div>
+
+    </div>
+
+  </section>
+
+
+  <!-- =====================================
+       SECTION 4 — UNLOCK EXPERIENCE
+  ====================================== -->
+
+  <section
+    class="unlock-section"
+    id="unlock"
+  >
+
+    <div class="unlock-stage">
+
+      <div class="unlock-content">
+
+        <p class="unlock-kicker">
+          THE GT3 RS EXPERIENCE
+        </p>
+
+        <h2 class="unlock-heading">
+          SCROLL FAST TO UNLOCK
+        </h2>
+
+
+        <!-- PROGRESS BAR -->
+
+        <div
+          class="unlock-progress"
+          id="unlockProgress"
+        >
+
+          <div class="unlock-progress-track">
+
+            <div
+              class="unlock-progress-fill"
+              id="unlockProgressFill"
+            ></div>
+
+          </div>
+
+          <span
+            class="unlock-percentage"
+            id="unlockPercentage"
+          >
+            00%
+          </span>
+
+        </div>
+
+
+        <!-- SUCCESS MESSAGE -->
+
+        <div
+          class="unlock-success"
+          id="unlockSuccess"
+        >
+
+          <p class="access-label">
+            ACCESS GRANTED.
+          </p>
+
+        </div>
+
+      </div>
+
+
+      <!-- FOOTER -->
+
+      <div class="unlock-footer">
+
+        <span>PORSCHE</span>
+
+        <span>911 GT3 RS</span>
+
+      </div>
+
+    </div>
+
+  </section>
+
+
+  <!-- =====================================
+       SECTION 5 — INTERIOR
+  ====================================== -->
+
+  <section
+    class="interior-section"
+    id="interior"
+  >
+
+    <div class="interior-stage">
+
+      <article class="interior-scene" data-interior-scene="0">
+
+        <img
+          src="assets/interior/cockpit.webp"
+          class="interior-image"
+          alt="Porsche 911 GT3 RS cockpit"
+          loading="eager"
+        >
+
+        <div class="interior-shade"></div>
+
+        <div class="interior-copy">
+
+          <p class="interior-kicker">
+            THE DRIVER'S WORLD
+          </p>
+
+          <h2>
+            STEP INSIDE.<br>THE RACE BEGINS.
+          </h2>
+
+          <p class="interior-description">
+            Everything inside the GT3 RS is arranged around one person. Low, focused and free of distraction, the cockpit puts the driver in command.
+          </p>
+
+        </div>
+
+      </article>
+
+
+      <article class="interior-scene" data-interior-scene="1">
+
+        <img
+          src="assets/interior/steering-wheel.webp"
+          class="interior-image"
+          alt="Porsche 911 GT3 RS steering wheel"
+          loading="eager"
+        >
+
+        <div class="interior-shade"></div>
+
+        <div class="interior-copy">
+
+          <p class="interior-kicker">
+            01 / STEERING WHEEL
+          </p>
+
+          <h2>
+            CONTROL,<br>AT YOUR FINGERTIPS.
+          </h2>
+
+          <p class="interior-description">
+            A compact, motorsport-inspired wheel keeps every input direct and every sensation clear.
+          </p>
+
+        </div>
+
+      </article>
+
+
+      <article class="interior-scene" data-interior-scene="2">
+
+        <img
+          src="assets/interior/bucket-seats.webp"
+          class="interior-image"
+          alt="Porsche 911 GT3 RS bucket seats"
+          loading="eager"
+        >
+
+        <div class="interior-shade"></div>
+
+        <div class="interior-copy">
+
+          <p class="interior-kicker">
+            02 / BUCKET SEATS
+          </p>
+
+          <h2>
+            HELD IN<br>PLACE.
+          </h2>
+
+          <p class="interior-description">
+            Deep bolsters and a low seating position hold the driver firmly, so every ounce of focus stays on the road ahead.
+          </p>
+
+        </div>
+
+      </article>
+
+
+      <article class="interior-scene" data-interior-scene="3">
+
+        <img
+          src="assets/interior/instrumentation.webp"
+          class="interior-image"
+          alt="Porsche 911 GT3 RS instrument cluster"
+          loading="eager"
+        >
+
+        <div class="interior-shade"></div>
+
+        <div class="interior-copy">
+
+          <p class="interior-kicker">
+            03 / INSTRUMENTATION
+          </p>
+
+          <h2>
+            EVERY SIGNAL,<br>INSTANTLY.
+          </h2>
+
+          <p class="interior-description">
+            Clear information is placed exactly where the driver needs it, readable at a glance and never distracting.
+          </p>
+
+        </div>
+
+      </article>
+
+
+      <article class="interior-scene" data-interior-scene="4">
+
+        <img
+          src="assets/interior/center-console.webp"
+          class="interior-image"
+          alt="Porsche 911 GT3 RS center console"
+          loading="eager"
+        >
+
+        <div class="interior-shade"></div>
+
+        <div class="interior-copy">
+
+          <p class="interior-kicker">
+            04 / CENTER CONSOLE
+          </p>
+
+          <h2>
+            MINIMAL BY<br>DESIGN.
+          </h2>
+
+          <p class="interior-description">
+            Controls are reduced to what matters. Clean surfaces and purposeful switchgear keep the cabin focused on driving.
+          </p>
+
+        </div>
+
+      </article>
+
+
+      <article class="interior-scene" data-interior-scene="5">
+
+        <img
+          src="assets/interior/interior-details.webp"
+          class="interior-image"
+          alt="Porsche 911 GT3 RS complete interior"
+          loading="eager"
+        >
+
+        <div class="interior-shade"></div>
+
+        <div class="interior-copy">
+
+          <p class="interior-kicker">
+            05 / COMPLETE INTERIOR
+          </p>
+
+          <h2>
+            BUILT AROUND<br>THE DRIVER.
+          </h2>
+
+          <p class="interior-description">
+            Together, every detail forms a cabin with a single purpose: to connect driver, machine and road.
+          </p>
+
+        </div>
+
+      </article>
+
+
+      <div class="interior-progress">
+
+        <span class="interior-progress-track">
+
+          <span id="interiorProgressFill"></span>
+
+        </span>
+
+        <span id="interiorSceneCounter">
+          01 / 06
+        </span>
+
+      </div>
+
+      <div class="interior-scroll-hint">
+        KEEP SCROLLING
+      </div>
+
+    </div>
+
+  </section>
+
+
+  <!-- =====================================
+       SECTION 6 — ENGINE
+  ====================================== -->
+
+  <section
+    class="engine-section"
+    id="engine"
+  >
+
+    <div class="engine-stage">
+
+      <!-- INTRODUCTION -->
+
+      <div class="engine-intro">
+
+        <p class="engine-intro-label">
+          THE ENGINE
+        </p>
+
+        <h2 class="engine-intro-heading">
+          <span class="engine-line"><span>THE HEART OF</span></span>
+          <span class="engine-line"><span>THE MACHINE.</span></span>
+        </h2>
+
+        <p class="engine-intro-text">
+          At the core of every movement lies an uncompromising engineering philosophy.
+        </p>
+
+        <span class="engine-intro-rule"></span>
+
+      </div>
+
+      <article class="engine-scene" data-engine-scene="0">
+
+        <img
+          src="assets/engine/engine-overview.webp"
+          class="engine-image"
+          alt="Porsche 911 GT3 RS engine overview"
+          loading="eager"
+        >
+
+        <div class="engine-shade"></div>
+
+        <div class="engine-copy">
+
+          <p class="engine-kicker">
+            01 / THE HEART
+          </p>
+
+          <h2 class="engine-heading">
+              <span class="engine-line"><span>THE HEART.</span></span>
+          </h2>
+
+          <p class="engine-description">
+            A naturally aspirated flat-six sits behind the rear axle, built to rev, respond and define the character of the GT3 RS.
+          </p>
+
+        </div>
+
+      </article>
+
+
+      <article class="engine-scene" data-engine-scene="1">
+
+        <img
+          src="assets/engine/flat-six.webp"
+          class="engine-image"
+          alt="Porsche 911 GT3 RS flat-six engine details"
+          loading="eager"
+        >
+
+        <div class="engine-shade"></div>
+
+        <div class="engine-copy">
+
+          <p class="engine-kicker">
+            02 / FLAT-SIX
+          </p>
+
+          <h2 class="engine-heading">
+              <span class="engine-line"><span>SIX CYLINDERS.</span></span>
+              <span class="engine-line"><span>ONE PURPOSE.</span></span>
+          </h2>
+
+          <p class="engine-description">
+            Six horizontally opposed cylinders work in perfect balance, delivering smooth power and an unmistakable mechanical rhythm.
+          </p>
+
+        </div>
+
+      </article>
+
+
+      <article class="engine-scene" data-engine-scene="2">
+
+        <img
+          src="assets/engine/intake.webp"
+          class="engine-image"
+          alt="Porsche 911 GT3 RS engine intake system"
+          loading="eager"
+        >
+
+        <div class="engine-shade"></div>
+
+        <div class="engine-copy">
+
+          <p class="engine-kicker">
+            03 / INTAKE SYSTEM
+          </p>
+
+          <h2 class="engine-heading">
+              <span class="engine-line"><span>BREATHING</span></span>
+              <span class="engine-line"><span>PERFORMANCE.</span></span>
+          </h2>
+
+          <span class="engine-accent"></span>
+
+          <p class="engine-description">
+            Air is guided with precision into the engine, where every channel and surface is shaped to help it breathe freely at high revs.
+          </p>
+
+        </div>
+
+      </article>
+
+
+      <article class="engine-scene" data-engine-scene="3">
+
+        <img
+          src="assets/engine/exhaust.webp"
+          class="engine-image"
+          alt="Porsche 911 GT3 RS exhaust system"
+          loading="eager"
+        >
+
+        <div class="engine-shade"></div>
+
+        <div class="engine-copy">
+
+          <p class="engine-kicker">
+            04 / EXHAUST SYSTEM
+          </p>
+
+          <h2 class="engine-heading">
+              <span class="engine-line"><span>THE SOUND OF</span></span>
+              <span class="engine-line"><span>PRECISION.</span></span>
+          </h2>
+
+          <p class="engine-description">
+            Beyond power, the exhaust gives the GT3 RS its voice: sharp, focused and unmistakably mechanical.
+          </p>
+
+        </div>
+
+      </article>
+
+
+      <article class="engine-scene" data-engine-scene="4">
+
+        <img
+          src="assets/engine/engineering.webp"
+          class="engine-image"
+          alt="Porsche 911 GT3 RS engine engineering details"
+          loading="eager"
+        >
+
+        <div class="engine-shade"></div>
+
+        <div class="engine-copy">
+
+          <p class="engine-kicker">
+            05 / ENGINEERING DETAILS
+          </p>
+
+          <h2 class="engine-heading">
+              <span class="engine-line"><span>ENGINEERED</span></span>
+              <span class="engine-line"><span>TO RESPOND.</span></span>
+          </h2>
+
+          <p class="engine-description">
+            Every component has a purpose. Together they create an engine that answers instantly to every touch of the throttle.
+          </p>
+
+        </div>
+
+        <div class="engine-tech">
+
+          <span class="engine-tech-ticks"></span>
+
+          <span class="engine-tech-line"></span>
+
+          <span class="engine-tech-labels">
+            <span>EVERY COMPONENT HAS A PURPOSE</span>
+            <span>05</span>
+          </span>
+
+        </div>
+
+      </article>
+
+
+      <article class="engine-scene" data-engine-scene="5">
+
+        <img
+          src="assets/engine/engine-finale.webp"
+          class="engine-image"
+          alt="Porsche 911 GT3 RS engine finale"
+          loading="eager"
+        >
+
+        <div class="engine-shade"></div>
+
+        <div class="engine-copy engine-copy--center">
+
+          <p class="engine-kicker">
+            06 / THE FINALE
+          </p>
+
+          <h2 class="engine-heading">
+              <span class="engine-line"><span>PURE NATURALLY</span></span>
+              <span class="engine-line"><span>ASPIRATED.</span></span>
+          </h2>
+
+          <p class="engine-description">
+            No shortcuts. No compromise. Just an engine that rewards precision, from the first turn of the key to the final redline.
+          </p>
+
+        </div>
+
+      </article>
+
+
+      <div class="engine-progress">
+
+        <span class="engine-progress-track">
+
+          <span id="engineProgressFill"></span>
+
+        </span>
+
+        <span id="engineSceneCounter">
+          00 / 06
+        </span>
+
+      </div>
+
+      <div class="engine-scroll-hint">
+        KEEP SCROLLING
+      </div>
+
+    </div>
+
+  </section>
+
+
+  <!-- =====================================
+       SECTION 7 — MESA KALLISTER
+  ====================================== -->
+
+  <section
+    class="signature-section"
+    id="signature"
+  >
+
+    <div class="signature-stage">
+
+      <div class="signature-group">
+
+        <h2
+          class="signature-name"
+          aria-label="MESA KALLISTER"
+        >
+
+          <span
+            class="signature-layer signature-base"
+            aria-hidden="true"
+          >MESA KALLISTER</span>
+
+          <span
+            class="signature-layer signature-fill"
+            aria-hidden="true"
+          >MESA KALLISTER</span>
+
+        </h2>
+
+      </div>
+
+
+      <div class="signature-footer">
+
+        <p class="signature-copyright">
+          © 2026 MESA KALLISTER. ALL RIGHTS RESERVED.
+        </p>
+
+        <p class="signature-disclaimer">
+          An independent, unofficial automotive showcase concept.
+          Porsche and 911 GT3 RS are trademarks of their respective owners.
+          This project is not affiliated with, endorsed by, or sponsored by Porsche AG.
+        </p>
+
+        <div class="signature-contact">
+
+          <span class="signature-contact-label">
+            CONTACT
+          </span>
+
+          <a
+            class="signature-email"
+            href="mailto:mridul17757@gmail.com"
+          >mridul17757@gmail.com</a>
+
+        </div>
+
+      </div>
+
+    </div>
+
+  </section>
+
+
+</main>
+
+
+<!-- =====================================
+     JAVASCRIPT
+====================================== -->
+
+<script src="script.js"></script>
+
+</body>
+
+</html>

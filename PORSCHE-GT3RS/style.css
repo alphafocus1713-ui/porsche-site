@@ -1,0 +1,2400 @@
+
+/* ==========================================
+   PORSCHE 911 GT3 RS
+   CINEMATIC AUTOMOTIVE EXPERIENCE
+========================================== */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  background: #080808;
+  scroll-behavior: smooth;
+}
+
+body {
+  width: 100%;
+  overflow-x: hidden;
+  background: #080808;
+  color: #fff;
+  font-family: 'Inter', sans-serif;
+}
+
+/* ==========================================
+   SECTION 1 — HERO
+========================================== */
+
+.hero {
+  position: relative;
+  width: 100%;
+  height: 250vh;
+  background: #080808;
+}
+
+.hero-stage {
+  position: sticky;
+  top: 0;
+  width: 100%;
+  height: 100vh;
+  height: 100svh;
+  min-height: 560px;
+  overflow: hidden;
+  background: #080808;
+}
+
+/* NAVIGATION */
+
+.main-nav {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  padding: 30px 5%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  z-index: 20;
+}
+
+.main-nav a {
+  color: #fff;
+  text-decoration: none;
+  font-size: 10px;
+  font-weight: 600;
+  letter-spacing: 2px;
+  transition: opacity 0.3s ease;
+}
+
+.main-nav a:hover {
+  opacity: 0.55;
+}
+
+.nav-brand {
+  font-size: 15px !important;
+  font-weight: 800 !important;
+  letter-spacing: 4px !important;
+}
+
+.nav-links {
+  display: flex;
+  align-items: center;
+  gap: 35px;
+}
+
+.nav-links a,
+.nav-links span {
+  color: #999;
+  font-size: 10px;
+  font-weight: 600;
+  letter-spacing: 2px;
+}
+
+.nav-links .active {
+  color: #fff;
+}
+
+.nav-links span {
+  opacity: 0.65;
+}
+
+.nav-model {
+  color: #888;
+  font-size: 10px;
+  font-weight: 600;
+  letter-spacing: 2px;
+}
+
+/* CAR CANVAS */
+
+.car-container {
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  width: 100%;
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 75px 0 135px;
+  pointer-events: none;
+}
+
+#carCanvas {
+  display: block;
+  width: 100%;
+  max-width: 1280px;
+  height: auto;
+  max-height: 72vh;
+  object-fit: contain;
+}
+
+/* HERO STORY */
+
+.story-overlay {
+  position: absolute;
+  z-index: 5;
+  top: 43%;
+  left: 50%;
+  width: 94%;
+  transform: translate(-50%, -50%);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  pointer-events: none;
+}
+
+.story-kicker {
+  margin-bottom: 18px;
+  color: rgba(255, 255, 255, 0.48);
+  font-size: 9px;
+  font-weight: 600;
+  letter-spacing: 6px;
+}
+
+.story-message {
+  max-width: 1100px;
+  color: rgba(255, 255, 255, 0.30);
+  font-size: clamp(42px, 7.5vw, 108px);
+  font-weight: 900;
+  line-height: 0.98;
+  letter-spacing: -5px;
+  text-transform: uppercase;
+  overflow-wrap: anywhere;
+  text-shadow: 0 2px 25px rgba(0, 0, 0, 0.08);
+  transition: opacity 0.4s ease, transform 0.4s ease;
+}
+
+.story-message.is-changing {
+  opacity: 0;
+  transform: translateY(12px);
+}
+
+/* HERO IDENTITY */
+
+.hero-content {
+  position: absolute;
+  z-index: 10;
+  left: 6%;
+  bottom: 9%;
+}
+
+.eyebrow {
+  margin-bottom: 12px;
+  color: #bcbcbc;
+  font-size: 10px;
+  font-weight: 600;
+  letter-spacing: 4px;
+}
+
+.hero-content h1 {
+  color: #fff;
+  font-size: clamp(34px, 5vw, 64px);
+  font-weight: 900;
+  letter-spacing: -3px;
+  line-height: 1;
+}
+
+.scroll-indicator {
+  display: flex;
+  align-items: center;
+  gap: 13px;
+  margin-top: 25px;
+  color: #888;
+  font-size: 9px;
+  font-weight: 600;
+  letter-spacing: 3px;
+}
+
+.scroll-line {
+  width: 30px;
+  height: 1px;
+  background: #fff;
+  opacity: 0.65;
+}
+
+.frame-counter {
+  position: absolute;
+  right: 5%;
+  bottom: 5%;
+  z-index: 10;
+  color: #777;
+  font-size: 10px;
+  font-weight: 600;
+  letter-spacing: 4px;
+  font-variant-numeric: tabular-nums;
+}
+
+/* ==========================================
+   SECTION 2 — AERODYNAMICS
+========================================== */
+
+.aero-section {
+  position: relative;
+  width: 100%;
+  height: 500vh;
+  background: #080808;
+}
+
+.aero-stage {
+  position: sticky;
+  top: 0;
+  width: 100%;
+  height: 100vh;
+  height: 100svh;
+  min-height: 560px;
+  overflow: hidden;
+  isolation: isolate;
+  background: #080808;
+}
+
+.aero-scene {
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  overflow: hidden;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  background: #080808;
+
+  opacity: 0;
+  visibility: hidden;
+  pointer-events: none;
+
+  transform: scale(1.025);
+
+  transition:
+    opacity 1.15s cubic-bezier(0.22, 1, 0.36, 1),
+    transform 1.5s cubic-bezier(0.22, 1, 0.36, 1),
+    visibility 1.15s;
+}
+
+.aero-scene.active {
+  opacity: 1;
+  visibility: visible;
+  transform: scale(1);
+}
+
+/* INTRO */
+
+.aero-intro {
+  z-index: 2;
+  background:
+    radial-gradient(
+      ellipse at 50% 48%,
+      #191919 0%,
+      #0b0b0b 48%,
+      #080808 78%
+    );
+}
+
+.intro-content {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  padding: 0 8%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+}
+
+.aero-kicker {
+  color: rgba(255, 255, 255, 0.65);
+  font-size: 9px;
+  font-weight: 600;
+  letter-spacing: 5px;
+  margin-bottom: 28px;
+}
+
+.intro-content h2 {
+  color: rgba(255, 255, 255, 0.65);
+  font-size: clamp(55px, 10vw, 145px);
+  font-weight: 900;
+  line-height: 0.91;
+  letter-spacing: -7px;
+}
+
+.intro-bottom {
+  position: absolute;
+  bottom: 8%;
+  left: 8%;
+  right: 8%;
+  display: flex;
+  justify-content: space-between;
+  color: rgba(255, 255, 255, 0.55);
+  font-size: 9px;
+  letter-spacing: 3px;
+}
+
+/* AERODYNAMICS IMAGES */
+
+.aero-image {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  object-position: center;
+  opacity: 0.92;
+  transform: scale(1.02);
+  transition: transform 2.2s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.aero-scene.active .aero-image {
+  transform: scale(1);
+}
+
+.aero-image-shade {
+  position: absolute;
+  inset: 0;
+  z-index: 2;
+  pointer-events: none;
+
+  background:
+    linear-gradient(
+      to top,
+      rgba(0, 0, 0, 0.88) 0%,
+      rgba(0, 0, 0, 0.42) 24%,
+      rgba(0, 0, 0, 0.05) 60%,
+      rgba(0, 0, 0, 0.30) 100%
+    );
+}
+
+/* AERODYNAMICS COPY */
+
+.aero-copy {
+  position: absolute;
+  z-index: 3;
+  left: 8%;
+  bottom: 14%;
+  width: 70%;
+  max-width: 900px;
+  pointer-events: none;
+}
+
+.aero-copy .aero-kicker {
+  margin-bottom: 18px;
+}
+
+.aero-copy h2 {
+  color: rgba(255, 255, 255, 0.75);
+  font-size: clamp(48px, 8vw, 110px);
+  font-weight: 900;
+  line-height: 0.92;
+  letter-spacing: -5px;
+}
+
+.aero-description {
+  max-width: 550px;
+  margin-top: 25px;
+  color: rgba(255, 255, 255, 0.90);
+  font-size: 14px;
+  font-weight: 400;
+  line-height: 1.85;
+  letter-spacing: 0.15px;
+}
+
+/* AERODYNAMICS PROGRESS */
+
+.aero-progress {
+  position: absolute;
+  z-index: 10;
+  top: 50%;
+  right: 5%;
+  transform: translateY(-50%);
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  writing-mode: vertical-rl;
+  color: rgba(255, 255, 255, 0.65);
+  font-size: 9px;
+  letter-spacing: 3px;
+}
+
+.aero-progress-line {
+  display: block;
+  width: 1px;
+  height: 85px;
+  background: rgba(255, 255, 255, 0.20);
+  overflow: hidden;
+}
+
+#aeroProgressFill {
+  display: block;
+  width: 100%;
+  height: 0%;
+  background: #fff;
+  transition: height 0.2s linear;
+}
+
+.aero-scroll-hint {
+  position: absolute;
+  z-index: 10;
+  bottom: 5%;
+  right: 5%;
+  color: rgba(255, 255, 255, 0.55);
+  font-size: 8px;
+  font-weight: 600;
+  letter-spacing: 3px;
+}
+
+/* ==========================================
+   SECTION 3 — EXTERIOR DETAIL GALLERY
+========================================== */
+
+.exterior-section {
+  position: relative;
+  width: 100%;
+  height: 500vh;
+  background: #080808;
+}
+
+.exterior-stage {
+  position: sticky;
+  top: 0;
+  width: 100%;
+  height: 100vh;
+  height: 100svh;
+  min-height: 560px;
+  overflow: hidden;
+  isolation: isolate;
+  background: #080808;
+}
+
+/* EXTERIOR SCENES */
+
+.exterior-scene {
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  overflow: hidden;
+  background: #080808;
+
+  opacity: 1;
+  visibility: hidden;
+  pointer-events: none;
+
+  /*
+    Different from Aerodynamics:
+    Each new image is revealed
+    from the bottom upward.
+  */
+
+  clip-path: inset(100% 0 0 0);
+
+  transform: translateY(3%);
+
+  transition:
+    clip-path 1.15s cubic-bezier(0.76, 0, 0.24, 1),
+    transform 1.25s cubic-bezier(0.22, 1, 0.36, 1),
+    visibility 1.15s;
+}
+
+.exterior-scene.active {
+  visibility: visible;
+  clip-path: inset(0 0 0 0);
+  transform: translateY(0);
+}
+
+/* EXTERIOR IMAGE */
+
+.exterior-image {
+  position: absolute;
+  inset: 0;
+  margin: auto;
+
+  /* Always a 16:9 frame, centered in the stage */
+  width: min(100%, 177.78vh);
+  width: min(100%, 177.78svh);
+  height: auto;
+  aspect-ratio: 16 / 9;
+
+  display: block;
+
+  object-fit: cover;
+  object-position: center;
+
+  transform: scale(1.06);
+
+  transition:
+    transform 2.4s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.exterior-scene.active .exterior-image {
+  transform: scale(1);
+}
+
+/* IMAGE SHADE */
+
+.exterior-image-shade {
+  position: absolute;
+  inset: 0;
+  z-index: 2;
+  pointer-events: none;
+
+  background:
+    linear-gradient(
+      to top,
+      rgba(0, 0, 0, 0.90) 0%,
+      rgba(0, 0, 0, 0.66) 22%,
+      rgba(0, 0, 0, 0.18) 52%,
+      rgba(0, 0, 0, 0.08) 75%,
+      rgba(0, 0, 0, 0.24) 100%
+    ),
+    linear-gradient(
+      to right,
+      rgba(0, 0, 0, 0.18),
+      transparent 65%
+    );
+}
+
+/* EXTERIOR TYPOGRAPHY */
+
+.exterior-copy {
+  position: absolute;
+  z-index: 3;
+
+  left: 8%;
+  bottom: 15%;
+
+  width: 72%;
+  max-width: 850px;
+
+  pointer-events: none;
+
+  opacity: 0;
+  transform: translateY(35px);
+
+  transition:
+    opacity 0.8s ease,
+    transform 1s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.exterior-scene.active .exterior-copy {
+  opacity: 1;
+  transform: translateY(0);
+  transition-delay: 0.38s;
+}
+
+/* CATEGORY LABEL */
+
+.exterior-kicker {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+
+  margin-bottom: 22px;
+
+  color: rgba(255, 255, 255, 0.75);
+
+  font-size: 9px;
+  font-weight: 600;
+  letter-spacing: 4px;
+}
+
+.exterior-kicker::before {
+  content: "";
+  display: block;
+  width: 32px;
+  height: 1px;
+  background: rgba(255, 255, 255, 0.75);
+}
+
+/* HEADLINE */
+
+.exterior-copy h2 {
+  color: rgba(255, 255, 255, 0.92);
+
+  font-size: clamp(58px, 8.5vw, 112px);
+  font-weight: 900;
+
+  line-height: 0.90;
+  letter-spacing: -6px;
+
+  text-transform: uppercase;
+}
+
+/* DESCRIPTION */
+
+.exterior-description {
+  max-width: 520px;
+
+  margin-top: 27px;
+
+  color: rgba(255, 255, 255, 0.88);
+
+  font-size: 14px;
+  font-weight: 400;
+
+  line-height: 1.85;
+  letter-spacing: 0.15px;
+}
+
+/* IMAGE NUMBER */
+
+.exterior-index {
+  position: absolute;
+  z-index: 5;
+
+  top: 50%;
+  right: 5%;
+
+  transform: translateY(-50%);
+  writing-mode: vertical-rl;
+
+  color: rgba(255, 255, 255, 0.72);
+
+  font-size: 9px;
+  font-weight: 600;
+  letter-spacing: 4px;
+}
+
+/* EXTERIOR PROGRESS */
+
+.exterior-progress {
+  position: absolute;
+  z-index: 10;
+
+  top: 50%;
+  left: 5%;
+
+  transform: translateY(-50%);
+
+  display: flex;
+  align-items: center;
+  gap: 13px;
+
+  writing-mode: vertical-rl;
+
+  color: rgba(255, 255, 255, 0.72);
+
+  font-size: 8px;
+  font-weight: 600;
+  letter-spacing: 3px;
+}
+
+.exterior-progress-track {
+  display: block;
+
+  width: 1px;
+  height: 90px;
+
+  background: rgba(255, 255, 255, 0.25);
+  overflow: hidden;
+}
+
+#exteriorProgressFill {
+  display: block;
+
+  width: 100%;
+  height: 0%;
+
+  background: #fff;
+
+  transition: height 0.2s linear;
+}
+
+/* SCROLL HINT */
+
+.exterior-scroll-hint {
+  position: absolute;
+  z-index: 10;
+
+  right: 5%;
+  bottom: 5%;
+
+  color: rgba(255, 255, 255, 0.58);
+
+  font-size: 8px;
+  font-weight: 600;
+  letter-spacing: 3px;
+}
+
+
+/* ==========================================
+   TABLET
+========================================== */
+
+@media (min-width: 601px) and (max-width: 900px) {
+
+  .story-message {
+    font-size: clamp(54px, 9vw, 82px);
+    letter-spacing: -3px;
+  }
+
+  .story-overlay {
+    top: 42%;
+  }
+
+  .hero-content {
+    bottom: 8%;
+  }
+
+  .aero-copy {
+    width: 82%;
+  }
+
+  .aero-copy h2 {
+    font-size: clamp(55px, 9vw, 85px);
+  }
+
+  .exterior-copy {
+    width: 82%;
+  }
+
+  .exterior-copy h2 {
+    font-size: clamp(62px, 9vw, 90px);
+  }
+
+  .exterior-description {
+    max-width: 480px;
+  }
+
+}
+
+
+/* ==========================================
+   MOBILE
+========================================== */
+
+@media (max-width: 600px) {
+
+  .main-nav {
+    padding: 25px 22px;
+  }
+
+  .nav-brand {
+    font-size: 12px !important;
+    letter-spacing: 3px !important;
+  }
+
+  .nav-links {
+    gap: 13px;
+  }
+
+  .nav-links a,
+  .nav-links span {
+    font-size: 8px;
+    letter-spacing: 1px;
+  }
+
+  .nav-model {
+    display: none;
+  }
+
+  .car-container {
+    padding: 65px 0 125px;
+  }
+
+  #carCanvas {
+    width: 100%;
+    max-height: 58vh;
+  }
+
+  .story-overlay {
+    top: 43%;
+    width: 92%;
+  }
+
+  .story-kicker {
+    margin-bottom: 14px;
+    font-size: 8px;
+    letter-spacing: 4px;
+  }
+
+  .story-message {
+    font-size: clamp(39px, 11vw, 64px);
+    font-weight: 900;
+    line-height: 0.98;
+    letter-spacing: -2.5px;
+    color: rgba(255, 255, 255, 0.34);
+  }
+
+  .hero-content {
+    left: 6%;
+    bottom: 10%;
+  }
+
+  .eyebrow {
+    font-size: 8px;
+    letter-spacing: 3px;
+    margin-bottom: 10px;
+  }
+
+  .hero-content h1 {
+    font-size: clamp(35px, 9vw, 52px);
+    letter-spacing: -2px;
+  }
+
+  .scroll-indicator {
+    margin-top: 22px;
+    gap: 10px;
+    font-size: 8px;
+    letter-spacing: 2.5px;
+  }
+
+  .scroll-line {
+    width: 23px;
+  }
+
+  .frame-counter {
+    right: 6%;
+    bottom: 4%;
+    font-size: 8px;
+    letter-spacing: 2px;
+  }
+
+
+  /* AERODYNAMICS MOBILE */
+
+  .aero-section {
+    height: 500vh;
+  }
+
+  .aero-stage {
+    min-height: 520px;
+  }
+
+  .intro-content {
+    padding: 0 6%;
+  }
+
+  .intro-content .aero-kicker {
+    font-size: 7px;
+    letter-spacing: 3px;
+    margin-bottom: 22px;
+  }
+
+  .intro-content h2 {
+    font-size: clamp(43px, 12vw, 72px);
+    letter-spacing: -3px;
+    line-height: 0.98;
+  }
+
+  .intro-bottom {
+    left: 6%;
+    right: 6%;
+    bottom: 7%;
+    font-size: 7px;
+    letter-spacing: 2px;
+  }
+
+  .aero-image {
+    width: 100%;
+    height: 66%;
+    top: 12%;
+    bottom: auto;
+    object-fit: contain;
+  }
+
+  .aero-image-shade {
+    background:
+      linear-gradient(
+        to top,
+        #080808 0%,
+        rgba(8, 8, 8, 0.88) 18%,
+        rgba(8, 8, 8, 0.12) 60%,
+        rgba(8, 8, 8, 0.30) 100%
+      );
+  }
+
+  .aero-copy {
+    left: 6%;
+    bottom: 12%;
+    width: 86%;
+  }
+
+  .aero-copy .aero-kicker {
+    font-size: 7px;
+    letter-spacing: 3px;
+    margin-bottom: 13px;
+  }
+
+  .aero-copy h2 {
+    font-size: clamp(43px, 11vw, 65px);
+    letter-spacing: -2.5px;
+    line-height: 0.98;
+    color: rgba(255, 255, 255, 0.75);
+  }
+
+  .aero-description {
+    max-width: 100%;
+    margin-top: 17px;
+    font-size: 11px;
+    line-height: 1.75;
+    color: rgba(255, 255, 255, 0.90);
+  }
+
+  .aero-progress {
+    top: 48%;
+    right: 3%;
+    gap: 9px;
+    font-size: 7px;
+    letter-spacing: 2px;
+  }
+
+  .aero-progress-line {
+    height: 65px;
+  }
+
+  .aero-scroll-hint {
+    bottom: 4%;
+    right: 6%;
+    font-size: 7px;
+    letter-spacing: 2px;
+  }
+
+
+  /* EXTERIOR MOBILE */
+
+  .exterior-section {
+    height: 500vh;
+  }
+
+  .exterior-stage {
+    min-height: 520px;
+  }
+
+  .exterior-image {
+    inset: 12% 0 auto 0;
+    margin: 0 auto;
+    width: 100%;
+    height: auto;
+    aspect-ratio: 16 / 9;
+    object-fit: cover;
+    object-position: center;
+  }
+
+  .exterior-image-shade {
+    background:
+      linear-gradient(
+        to top,
+        rgba(0, 0, 0, 0.94) 0%,
+        rgba(0, 0, 0, 0.78) 27%,
+        rgba(0, 0, 0, 0.22) 65%,
+        rgba(0, 0, 0, 0.25) 100%
+      );
+  }
+
+  .exterior-copy {
+    left: 7%;
+    bottom: 13%;
+    width: 83%;
+  }
+
+  .exterior-kicker {
+    gap: 10px;
+    margin-bottom: 17px;
+    font-size: 7px;
+    letter-spacing: 2.5px;
+  }
+
+  .exterior-kicker::before {
+    width: 20px;
+  }
+
+  .exterior-copy h2 {
+    font-size: clamp(43px, 11.5vw, 67px);
+    line-height: 0.96;
+    letter-spacing: -2.5px;
+  }
+
+  .exterior-description {
+    max-width: 100%;
+    margin-top: 19px;
+    font-size: 11px;
+    line-height: 1.75;
+    letter-spacing: 0.1px;
+  }
+
+  .exterior-index {
+    top: 12%;
+    right: 7%;
+    font-size: 7px;
+    letter-spacing: 2px;
+  }
+
+  .exterior-progress {
+    top: 43%;
+    left: 3%;
+    gap: 8px;
+    font-size: 7px;
+    letter-spacing: 2px;
+  }
+
+  .exterior-progress-track {
+    height: 65px;
+  }
+
+  .exterior-scroll-hint {
+    right: 7%;
+    bottom: 5%;
+    font-size: 7px;
+    letter-spacing: 2px;
+  }
+
+}
+
+
+/* ==========================================
+   SMALL MOBILE
+========================================== */
+
+@media (max-width: 360px) {
+
+  .nav-links {
+    gap: 9px;
+  }
+
+  .nav-links a,
+  .nav-links span {
+    font-size: 7px;
+  }
+
+  .story-message {
+    font-size: 37px;
+    letter-spacing: -2px;
+  }
+
+  .hero-content h1 {
+    font-size: 34px;
+  }
+
+  .aero-copy h2 {
+    font-size: 40px;
+  }
+
+  .aero-description {
+    font-size: 10px;
+  }
+
+  .exterior-copy h2 {
+    font-size: 40px;
+    letter-spacing: -2px;
+  }
+
+  .exterior-description {
+    font-size: 10px;
+    line-height: 1.7;
+  }
+
+}
+
+
+/* ==========================================
+   ACCESSIBILITY
+========================================== */
+
+@media (prefers-reduced-motion: reduce) {
+
+  *,
+  *::before,
+  *::after {
+    scroll-behavior: auto !important;
+    transition-duration: 0.01ms !important;
+  }
+
+}
+
+/* ==========================================
+   SECTION 4 — UNLOCK EXPERIENCE
+========================================== */
+
+.unlock-section {
+  position: relative;
+  width: 100%;
+  height: 500vh;
+  background: #080808;
+}
+
+.unlock-stage {
+  position: sticky;
+  top: 0;
+  width: 100%;
+  height: 100vh;
+  height: 100svh;
+  min-height: 560px;
+  overflow: hidden;
+  isolation: isolate;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  background:
+    radial-gradient(
+      ellipse at center,
+      #171717 0%,
+      #0c0c0c 45%,
+      #080808 78%
+    );
+}
+
+.unlock-content {
+  width: 90%;
+  max-width: 900px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+}
+
+.unlock-kicker {
+  margin-bottom: 35px;
+
+  color: rgba(255,255,255,0.48);
+
+  font-size: 9px;
+  font-weight: 600;
+  letter-spacing: 6px;
+}
+
+.unlock-heading {
+  color: rgba(255,255,255,0.85);
+
+  font-size: clamp(35px, 6vw, 76px);
+  font-weight: 900;
+
+  letter-spacing: -4px;
+  line-height: 1;
+}
+
+.unlock-progress {
+  width: min(440px, 85%);
+  margin-top: 55px;
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 17px;
+
+  opacity: 1;
+  transform: scaleX(1);
+
+  transition:
+    opacity 0.65s ease,
+    transform 0.85s cubic-bezier(0.22,1,0.36,1);
+}
+
+.unlock-progress-track {
+  width: 100%;
+  height: 2px;
+
+  overflow: hidden;
+
+  background: rgba(255,255,255,0.16);
+}
+
+.unlock-progress-fill {
+  width: 0%;
+  height: 100%;
+
+  background: #fff;
+
+  transition: width 0.08s linear;
+}
+
+.unlock-percentage {
+  color: rgba(255,255,255,0.65);
+
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 4px;
+
+  font-variant-numeric: tabular-nums;
+}
+
+/* SUCCESS */
+
+
+.unlock-success {
+  position: absolute;
+  inset: 0;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  opacity: 0;
+  visibility: hidden;
+  pointer-events: none;
+
+  transition:
+    opacity 1s ease 0.7s,
+    visibility 1s ease 0.7s;
+}
+
+.unlock-success .access-label {
+  color: #ffffff;
+  font-size: clamp(28px, 5vw, 64px);
+  font-weight: 800;
+  letter-spacing: 0.18em;
+  text-align: center;
+
+  transform: translateY(20px);
+
+  transition: transform 1s ease 0.7s;
+}
+
+.unlock-section.unlocked .unlock-success {
+  opacity: 1;
+  visibility: visible;
+}
+
+.unlock-section.unlocked .unlock-success .access-label {
+  transform: translateY(0);
+}
+
+.unlock-section.unlocked .unlock-progress {
+  opacity: 0;
+  transform: scaleX(0.35);
+  transition:
+    opacity 0.6s ease,
+    transform 0.6s ease;
+}
+
+.unlock-section.unlocked .unlock-heading,
+.unlock-section.unlocked .unlock-kicker {
+  opacity: 0;
+  transition: opacity 0.5s ease;
+}
+
+/* FOOTER */
+
+.unlock-footer {
+  position: absolute;
+  bottom: 5%;
+  left: 6%;
+  right: 6%;
+
+  display: flex;
+  justify-content: space-between;
+
+  color: rgba(255,255,255,0.35);
+
+  font-size: 8px;
+  font-weight: 600;
+  letter-spacing: 3px;
+}
+
+/* MOBILE */
+
+@media (max-width: 600px) {
+
+  .unlock-stage {
+    min-height: 520px;
+  }
+
+  .unlock-kicker {
+    font-size: 7px;
+    letter-spacing: 4px;
+    margin-bottom: 28px;
+  }
+
+  .unlock-heading {
+    font-size: clamp(32px, 9vw, 52px);
+    letter-spacing: -2px;
+  }
+
+  .unlock-progress {
+    margin-top: 42px;
+  }
+
+  .access-label {
+    font-size: clamp(35px, 10vw, 58px);
+    letter-spacing: -2px;
+  }
+
+  .unlock-footer {
+    font-size: 7px;
+    letter-spacing: 2px;
+  }
+
+}
+
+@media (prefers-reduced-motion: reduce) {
+
+  .unlock-progress,
+  .unlock-success,
+  .unlock-heading,
+  .unlock-kicker {
+    transition-duration: 0.01ms !important;
+  }
+
+}
+
+/* ==========================================
+   SECTION 5 — INTERIOR SCROLL TIMELINE
+   (self-contained: nothing above is changed)
+========================================== */
+
+.interior-section {
+  position: relative;
+  width: 100%;
+
+  /*
+    Height is exactly 100vh / 0.15.
+    The first 15% of the timeline is the section
+    sliding in (cockpit introduction), the remaining
+    85% is the pinned scene sequence.
+  */
+  height: calc(100vh / 0.15);
+
+  background: #080808;
+}
+
+.interior-stage {
+  position: sticky;
+  top: 0;
+
+  width: 100%;
+  height: 100vh;
+  height: 100svh;
+  min-height: 560px;
+
+  overflow: hidden;
+  isolation: isolate;
+
+  background: #080808;
+}
+
+/* SCENES */
+
+.interior-scene {
+  position: absolute;
+  inset: 0;
+  overflow: hidden;
+  isolation: isolate;
+
+  background: #080808;
+
+  opacity: 0;
+  visibility: hidden;
+  pointer-events: none;
+}
+
+.interior-scene[data-interior-scene="0"] {
+  visibility: visible;
+}
+
+/* IMAGE — always a centered 16:9 frame */
+
+.interior-image {
+  position: absolute;
+  inset: 0;
+  margin: auto;
+
+  width: min(100%, 177.78vh);
+  width: min(100%, 177.78svh);
+  height: auto;
+  aspect-ratio: 16 / 9;
+
+  display: block;
+
+  object-fit: cover;
+  object-position: center;
+
+  transform-origin: center center;
+  will-change: transform, filter, opacity;
+  backface-visibility: hidden;
+}
+
+.interior-shade {
+  position: absolute;
+  inset: 0;
+  z-index: 2;
+  pointer-events: none;
+
+  background:
+    linear-gradient(
+      to top,
+      rgba(0, 0, 0, 0.88) 0%,
+      rgba(0, 0, 0, 0.58) 24%,
+      rgba(0, 0, 0, 0.12) 55%,
+      rgba(0, 0, 0, 0.22) 100%
+    ),
+    linear-gradient(
+      to right,
+      rgba(0, 0, 0, 0.35),
+      transparent 62%
+    );
+}
+
+/* COPY */
+
+.interior-copy {
+  position: absolute;
+  z-index: 3;
+
+  left: 8%;
+  bottom: 14%;
+
+  width: 72%;
+  max-width: 780px;
+
+  opacity: 0;
+  pointer-events: none;
+
+  will-change: transform, opacity;
+}
+
+.interior-kicker {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+
+  margin-bottom: 22px;
+
+  color: rgba(255, 255, 255, 0.62);
+
+  font-size: 9px;
+  font-weight: 600;
+  letter-spacing: 4px;
+}
+
+.interior-kicker::before {
+  content: "";
+  display: block;
+
+  width: 32px;
+  height: 1px;
+
+  background: rgba(255, 255, 255, 0.62);
+}
+
+.interior-copy h2 {
+  color: rgba(255, 255, 255, 0.92);
+
+  font-size: clamp(50px, 7.4vw, 100px);
+  font-weight: 900;
+
+  line-height: 0.92;
+  letter-spacing: -5px;
+
+  text-transform: uppercase;
+}
+
+.interior-description {
+  max-width: 400px;
+
+  margin-top: 24px;
+  padding-left: 18px;
+
+  border-left: 1px solid rgba(255, 255, 255, 0.22);
+
+  color: rgba(255, 255, 255, 0.62);
+
+  font-size: 13px;
+  font-weight: 400;
+
+  line-height: 1.85;
+  letter-spacing: 0.3px;
+}
+
+/* PROGRESS */
+
+.interior-progress {
+  position: absolute;
+  z-index: 10;
+
+  top: 50%;
+  left: 5%;
+
+  transform: translateY(-50%);
+
+  display: flex;
+  align-items: center;
+  gap: 13px;
+
+  writing-mode: vertical-rl;
+
+  color: rgba(255, 255, 255, 0.72);
+
+  font-size: 8px;
+  font-weight: 600;
+  letter-spacing: 3px;
+}
+
+.interior-progress-track {
+  display: block;
+
+  width: 1px;
+  height: 90px;
+
+  background: rgba(255, 255, 255, 0.25);
+  overflow: hidden;
+}
+
+#interiorProgressFill {
+  display: block;
+
+  width: 100%;
+  height: 0%;
+
+  background: #fff;
+}
+
+.interior-scroll-hint {
+  position: absolute;
+  z-index: 10;
+
+  right: 5%;
+  bottom: 5%;
+
+  color: rgba(255, 255, 255, 0.5);
+
+  font-size: 8px;
+  font-weight: 600;
+  letter-spacing: 3px;
+}
+
+/* TABLET + MOBILE */
+
+@media (max-width: 900px) {
+
+  .interior-copy {
+    left: 7%;
+    width: 86%;
+  }
+
+  .interior-copy h2 {
+    letter-spacing: -3px;
+  }
+
+}
+
+@media (max-width: 600px) {
+
+  .interior-stage {
+    min-height: 520px;
+  }
+
+  .interior-image {
+    inset: 12% 0 auto 0;
+    margin: 0 auto;
+
+    width: 100%;
+    height: auto;
+    aspect-ratio: 16 / 9;
+  }
+
+  .interior-copy {
+    left: 7%;
+    bottom: 11%;
+    width: 86%;
+  }
+
+  .interior-kicker {
+    gap: 10px;
+    margin-bottom: 17px;
+
+    font-size: 7px;
+    letter-spacing: 2.5px;
+  }
+
+  .interior-kicker::before {
+    width: 20px;
+  }
+
+  .interior-copy h2 {
+    font-size: clamp(40px, 11vw, 60px);
+    line-height: 0.96;
+    letter-spacing: -2.5px;
+  }
+
+  .interior-description {
+    max-width: 100%;
+
+    margin-top: 18px;
+    padding-left: 14px;
+
+    font-size: 11px;
+    line-height: 1.75;
+  }
+
+  .interior-progress {
+    top: 43%;
+    left: 3%;
+    gap: 8px;
+
+    font-size: 7px;
+    letter-spacing: 2px;
+  }
+
+  .interior-progress-track {
+    height: 65px;
+  }
+
+  .interior-scroll-hint {
+    font-size: 7px;
+    letter-spacing: 2px;
+  }
+
+}
+
+
+/* ==========================================
+   SECTION 6 — ENGINE
+========================================== */
+
+.engine-section {
+  position: relative;
+  width: 100%;
+  height: 700vh;
+  background: #000;
+}
+
+.engine-stage {
+  position: sticky;
+  top: 0;
+
+  width: 100%;
+  height: 100vh;
+  height: 100svh;
+  min-height: 560px;
+
+  overflow: hidden;
+  isolation: isolate;
+
+  background: #000;
+}
+
+/* SCENES */
+
+.engine-scene {
+  position: absolute;
+  inset: 0;
+  overflow: hidden;
+  isolation: isolate;
+
+  background: #000;
+
+  opacity: 0;
+  visibility: hidden;
+  pointer-events: none;
+}
+
+.engine-image {
+  position: absolute;
+  inset: 0;
+  margin: auto;
+
+  width: min(100%, 177.78vh);
+  width: min(100%, 177.78svh);
+  height: auto;
+  aspect-ratio: 16 / 9;
+
+  display: block;
+
+  object-fit: cover;
+  object-position: center;
+
+  transform-origin: center center;
+  will-change: transform, filter, opacity;
+  backface-visibility: hidden;
+}
+
+.engine-shade {
+  position: absolute;
+  inset: 0;
+  z-index: 2;
+  pointer-events: none;
+
+  background:
+    linear-gradient(
+      to top,
+      rgba(0, 0, 0, 0.90) 0%,
+      rgba(0, 0, 0, 0.60) 24%,
+      rgba(0, 0, 0, 0.12) 55%,
+      rgba(0, 0, 0, 0.26) 100%
+    ),
+    linear-gradient(
+      to right,
+      rgba(0, 0, 0, 0.35),
+      transparent 62%
+    );
+}
+
+/* INTRO */
+
+.engine-intro {
+  position: absolute;
+  inset: 0;
+  z-index: 20;
+
+  padding: 0 8%;
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+
+  pointer-events: none;
+  will-change: transform, opacity;
+}
+
+.engine-intro-label {
+  margin-bottom: 28px;
+
+  color: rgba(255, 255, 255, 0.62);
+
+  font-size: 9px;
+  font-weight: 600;
+  letter-spacing: 6px;
+
+  opacity: 0;
+}
+
+.engine-intro-heading,
+.engine-heading {
+  font-weight: 900;
+  text-transform: uppercase;
+}
+
+.engine-intro-heading {
+  color: rgba(255, 255, 255, 0.92);
+
+  font-size: clamp(46px, 8vw, 118px);
+  line-height: 0.94;
+  letter-spacing: -6px;
+}
+
+.engine-line {
+  display: block;
+  overflow: hidden;
+  padding-bottom: 0.04em;
+}
+
+.engine-line > span {
+  display: block;
+  will-change: transform, opacity;
+}
+
+.engine-intro-text {
+  max-width: 420px;
+
+  margin-top: 30px;
+
+  color: rgba(255, 255, 255, 0.58);
+
+  font-size: 13px;
+  font-weight: 400;
+  line-height: 1.85;
+  letter-spacing: 0.3px;
+
+  opacity: 0;
+}
+
+.engine-intro-rule {
+  display: block;
+
+  width: min(220px, 50%);
+  height: 1px;
+
+  margin-top: 34px;
+
+  background: rgba(255, 255, 255, 0.5);
+
+  transform: scaleX(0);
+  transform-origin: center;
+}
+
+/* COPY */
+
+.engine-copy {
+  position: absolute;
+  z-index: 3;
+
+  left: 8%;
+  bottom: 14%;
+
+  width: 72%;
+  max-width: 780px;
+
+  opacity: 0;
+  pointer-events: none;
+
+  will-change: transform, opacity;
+}
+
+.engine-copy--center {
+  inset: 0;
+  left: 0;
+  bottom: 0;
+
+  width: 100%;
+  max-width: none;
+  padding: 0 8%;
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+}
+
+.engine-kicker {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+
+  margin-bottom: 22px;
+
+  color: rgba(255, 255, 255, 0.62);
+
+  font-size: 9px;
+  font-weight: 600;
+  letter-spacing: 4px;
+}
+
+.engine-kicker::before {
+  content: "";
+  display: block;
+
+  width: 32px;
+  height: 1px;
+
+  background: rgba(255, 255, 255, 0.62);
+}
+
+.engine-heading {
+  color: rgba(255, 255, 255, 0.92);
+
+  font-size: clamp(50px, 7.4vw, 100px);
+  line-height: 0.92;
+  letter-spacing: -5px;
+}
+
+.engine-accent {
+  display: block;
+
+  width: 140px;
+  height: 1px;
+
+  margin-top: 26px;
+
+  background: rgba(255, 255, 255, 0.6);
+
+  transform: scaleX(0);
+  transform-origin: left;
+}
+
+.engine-description {
+  max-width: 400px;
+
+  margin-top: 24px;
+  padding-left: 18px;
+
+  border-left: 1px solid rgba(255, 255, 255, 0.22);
+
+  color: rgba(255, 255, 255, 0.62);
+
+  font-size: 13px;
+  font-weight: 400;
+
+  line-height: 1.85;
+  letter-spacing: 0.3px;
+}
+
+.engine-copy--center .engine-description {
+  margin-left: auto;
+  margin-right: auto;
+  padding-left: 0;
+
+  border-left: 0;
+  text-align: center;
+}
+
+/* TECHNICAL LINE (scene 05) */
+
+.engine-tech {
+  position: absolute;
+  z-index: 3;
+
+  left: 8%;
+  right: 18%;
+  bottom: 8%;
+
+  pointer-events: none;
+}
+
+.engine-tech-ticks {
+  display: block;
+
+  height: 7px;
+
+  background:
+    repeating-linear-gradient(
+      to right,
+      rgba(255, 255, 255, 0.4) 0,
+      rgba(255, 255, 255, 0.4) 1px,
+      transparent 1px,
+      transparent 14px
+    );
+
+  transform: scaleX(0);
+  transform-origin: left;
+}
+
+.engine-tech-line {
+  display: block;
+
+  height: 1px;
+
+  background: rgba(255, 255, 255, 0.4);
+
+  transform: scaleX(0);
+  transform-origin: left;
+}
+
+.engine-tech-labels {
+  display: flex;
+  justify-content: space-between;
+
+  margin-top: 12px;
+
+  color: rgba(255, 255, 255, 0.5);
+
+  font-size: 8px;
+  font-weight: 600;
+  letter-spacing: 3px;
+
+  opacity: 0;
+}
+
+/* PROGRESS */
+
+.engine-progress {
+  position: absolute;
+  z-index: 30;
+
+  top: 50%;
+  left: 5%;
+
+  transform: translateY(-50%);
+
+  display: flex;
+  align-items: center;
+  gap: 13px;
+
+  writing-mode: vertical-rl;
+
+  color: rgba(255, 255, 255, 0.72);
+
+  font-size: 8px;
+  font-weight: 600;
+  letter-spacing: 3px;
+}
+
+.engine-progress-track {
+  display: block;
+
+  width: 1px;
+  height: 90px;
+
+  background: rgba(255, 255, 255, 0.25);
+  overflow: hidden;
+}
+
+#engineProgressFill {
+  display: block;
+
+  width: 100%;
+  height: 0%;
+
+  background: #fff;
+}
+
+.engine-scroll-hint {
+  position: absolute;
+  z-index: 30;
+
+  right: 5%;
+  bottom: 5%;
+
+  color: rgba(255, 255, 255, 0.5);
+
+  font-size: 8px;
+  font-weight: 600;
+  letter-spacing: 3px;
+}
+
+/* TABLET + MOBILE */
+
+@media (max-width: 900px) {
+
+  .engine-copy {
+    left: 7%;
+    width: 86%;
+  }
+
+  .engine-heading,
+  .engine-intro-heading {
+    letter-spacing: -3px;
+  }
+
+}
+
+@media (max-width: 600px) {
+
+  .engine-stage {
+    min-height: 520px;
+  }
+
+  .engine-image {
+    inset: 12% 0 auto 0;
+    margin: 0 auto;
+
+    width: 100%;
+    height: auto;
+    aspect-ratio: 16 / 9;
+  }
+
+  .engine-intro-label {
+    margin-bottom: 22px;
+
+    font-size: 7px;
+    letter-spacing: 4px;
+  }
+
+  .engine-intro-heading {
+    font-size: clamp(38px, 11.5vw, 64px);
+    line-height: 0.98;
+    letter-spacing: -2.5px;
+  }
+
+  .engine-intro-text {
+    max-width: 280px;
+
+    margin-top: 22px;
+
+    font-size: 11px;
+    line-height: 1.75;
+  }
+
+  .engine-intro-rule {
+    margin-top: 26px;
+  }
+
+  .engine-copy {
+    left: 7%;
+    bottom: 13%;
+    width: 86%;
+  }
+
+  .engine-copy--center {
+    bottom: 0;
+  }
+
+  .engine-kicker {
+    gap: 10px;
+    margin-bottom: 17px;
+
+    font-size: 7px;
+    letter-spacing: 2.5px;
+  }
+
+  .engine-kicker::before {
+    width: 20px;
+  }
+
+  .engine-heading {
+    font-size: clamp(38px, 10.5vw, 58px);
+    line-height: 0.96;
+    letter-spacing: -2.5px;
+  }
+
+  .engine-accent {
+    width: 90px;
+    margin-top: 18px;
+  }
+
+  .engine-description {
+    max-width: 100%;
+
+    margin-top: 18px;
+    padding-left: 14px;
+
+    font-size: 11px;
+    line-height: 1.75;
+  }
+
+  .engine-tech {
+    left: 7%;
+    right: 7%;
+    bottom: 5%;
+  }
+
+  .engine-tech-labels {
+    font-size: 6px;
+    letter-spacing: 2px;
+  }
+
+  .engine-progress {
+    top: 43%;
+    left: 3%;
+    gap: 8px;
+
+    font-size: 7px;
+    letter-spacing: 2px;
+  }
+
+  .engine-progress-track {
+    height: 65px;
+  }
+
+  .engine-scroll-hint {
+    font-size: 7px;
+    letter-spacing: 2px;
+  }
+
+}
+
+
+/* ==========================================
+   SECTION 7 — MESA KALLISTER (SIGNATURE)
+========================================== */
+
+.signature-section {
+  position: relative;
+  width: 100%;
+  height: 300vh;
+  background: #000;
+}
+
+/* soft fade-to-black edge over the end of the previous section */
+
+.signature-section::before {
+  content: "";
+  position: absolute;
+  z-index: 1;
+
+  left: 0;
+  right: 0;
+  top: -30vh;
+  height: 30vh;
+
+  background: linear-gradient(
+    to bottom,
+    rgba(0, 0, 0, 0) 0%,
+    rgba(0, 0, 0, 0.55) 55%,
+    #000 100%
+  );
+
+  pointer-events: none;
+}
+
+.signature-stage {
+  position: sticky;
+  top: 0;
+  z-index: 2;
+
+  width: 100%;
+  height: 100vh;
+  height: 100svh;
+  min-height: 560px;
+
+  overflow: hidden;
+  isolation: isolate;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  background: #000;
+}
+
+/* NAME (centered, settles upward on completion) */
+
+.signature-group {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  width: 100%;
+  padding: 0 4%;
+
+  will-change: transform;
+}
+
+.signature-name {
+  position: relative;
+  display: inline-block;
+
+  margin: 0;
+
+  font-family: 'Inter', sans-serif;
+  font-size: clamp(20px, 6.4vw, 128px);
+  font-weight: 800;
+  line-height: 1;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  white-space: nowrap;
+}
+
+/* two identical, precisely aligned layers */
+
+.signature-layer {
+  display: block;
+  white-space: nowrap;
+}
+
+.signature-base {
+  /* removes the trailing letter-spacing so the name is truly centered
+     and the fill reaches the final letter exactly at 100% */
+  margin-right: -0.2em;
+
+  color: #3a3a3a;
+  opacity: 0;
+}
+
+.signature-fill {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+
+  color: #fff;
+
+  clip-path: inset(0 100% 0 0);
+  -webkit-clip-path: inset(0 100% 0 0);
+
+  will-change: clip-path;
+}
+
+/* FOOTER */
+
+.signature-footer {
+  position: absolute;
+  z-index: 3;
+
+  left: 0;
+  right: 0;
+  top: 57%;
+
+  padding: 0 8%;
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+
+  pointer-events: none;
+}
+
+.signature-copyright {
+  color: rgba(255, 255, 255, 0.6);
+
+  font-size: 10px;
+  font-weight: 600;
+  letter-spacing: 3px;
+  text-transform: uppercase;
+
+  opacity: 0;
+}
+
+.signature-disclaimer {
+  max-width: 560px;
+
+  margin-top: 22px;
+
+  color: rgba(255, 255, 255, 0.4);
+
+  font-size: 11px;
+  font-weight: 400;
+  line-height: 1.9;
+  letter-spacing: 0.3px;
+
+  opacity: 0;
+}
+
+.signature-contact {
+  margin-top: 34px;
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+
+  opacity: 0;
+}
+
+.signature-contact-label {
+  color: rgba(255, 255, 255, 0.35);
+
+  font-size: 8px;
+  font-weight: 600;
+  letter-spacing: 4px;
+}
+
+.signature-email {
+  color: rgba(255, 255, 255, 0.78);
+
+  font-size: 12px;
+  font-weight: 500;
+  letter-spacing: 2px;
+  text-decoration: none;
+
+  transition: color 0.4s ease;
+}
+
+.signature-email:hover,
+.signature-email:focus-visible {
+  color: #fff;
+}
+
+/* MOBILE */
+
+@media (max-width: 600px) {
+
+  .signature-stage {
+    min-height: 520px;
+  }
+
+  .signature-name {
+    font-size: 7.4vw;
+    letter-spacing: 0.14em;
+  }
+
+  .signature-base {
+    margin-right: -0.14em;
+  }
+
+  .signature-footer {
+    top: 56%;
+    padding: 0 7%;
+  }
+
+  .signature-copyright {
+    font-size: 8px;
+    letter-spacing: 2px;
+  }
+
+  .signature-disclaimer {
+    margin-top: 18px;
+
+    font-size: 10px;
+    line-height: 1.8;
+  }
+
+  .signature-contact {
+    margin-top: 26px;
+  }
+
+  .signature-email {
+    font-size: 11px;
+    letter-spacing: 1.5px;
+  }
+
+}
